@@ -1,0 +1,41 @@
+{
+  "name": "ops-catalog",
+  "displayName": "Ops Catalog",
+  "description": "One in-editor reference for the local extensions, commands, chords, snippet prefixes, adapters and safety invariants.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "catalog",
+    "reference",
+    "cheat-sheet",
+    "ops",
+    "extensions"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:opsCatalog.open",
+    "onCommand:opsCatalog.reloadWindow"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "opsCatalog.open",
+        "title": "Open Ops Catalog",
+        "category": "Ops Catalog"
+      },
+      {
+        "command": "opsCatalog.reloadWindow",
+        "title": "Reload Ops Catalog Window",
+        "category": "Ops Catalog"
+      }
+    ]
+  }
+}
